@@ -5,7 +5,7 @@ import { Quote } from "lucide-react";
 
 const testimonials = [
     {
-        text: "GrowthAI completely changed how I approach social situations. The AI coach is surprisingly empathetic.",
+        text: "Verina AI completely changed how I approach social situations. The AI coach is surprisingly empathetic.",
         author: "Sarah L.",
         role: "UX Designer",
         emoji: "💖"
@@ -35,7 +35,7 @@ export default function Testimonials() {
         <section className="py-24 px-6 overflow-hidden">
             <div className="max-w-7xl mx-auto">
                 <h2 className="text-3xl md:text-5xl font-heading font-black mb-16 text-center">
-                    Trusted by <span className="text-accent-pink">thousands</span> of seekers.
+                    Trusted by <span className="text-nectarine">thousands</span> of seekers.
                 </h2>
 
                 <div className="flex flex-nowrap gap-6 animate-scroll pointer-events-none">
@@ -46,7 +46,7 @@ export default function Testimonials() {
                             className="min-w-[350px] md:min-w-[450px] p-8 rounded-[35px] glass border-white/5 flex flex-col justify-between"
                         >
                             <div className="mb-6">
-                                <Quote className="text-primary-purple mb-4" size={32} />
+                                <Quote className="text-oceanic mb-4" size={32} />
                                 <p className="text-lg md:text-xl font-sans text-foreground/80 leading-relaxed italic">
                                     &quot;{t.text}&quot;
                                 </p>

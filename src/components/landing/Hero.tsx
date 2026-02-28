@@ -65,15 +65,15 @@ export default function Hero() {
             className="relative min-h-screen flex flex-col items-center justify-center px-6 overflow-hidden pt-20"
         >
             {/* Background Blobs */}
-            <div className="absolute top-1/4 -left-20 w-72 h-72 bg-primary-purple/20 rounded-full blur-[100px] blob pointer-events-none" />
-            <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-primary-blue/20 rounded-full blur-[120px] blob pointer-events-none" />
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-accent-pink/10 rounded-full blur-[150px] blob pointer-events-none" />
+            <div className="absolute top-1/4 -left-20 w-72 h-72 bg-oceanic/20 rounded-full blur-[100px] blob pointer-events-none" />
+            <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-nectarine/20 rounded-full blur-[120px] blob pointer-events-none" />
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-nectarine/10 rounded-full blur-[150px] blob pointer-events-none" />
 
             <div className="relative z-10 text-center max-w-4xl mx-auto">
                 <motion.div
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    className="inline-block px-4 py-1.5 rounded-full glass border-white/10 text-xs font-bold uppercase tracking-widest text-primary-purple mb-8"
+                    className="inline-block px-4 py-1.5 rounded-full glass border-white/10 text-xs font-bold uppercase tracking-widest text-oceanic mb-8"
                 >
                     Your AI Growth Companion
                 </motion.div>
@@ -100,14 +100,14 @@ export default function Hero() {
                     <MagneticButton>
                         <Link
                             href="#journey"
-                            className="px-10 py-4 rounded-full bg-primary-purple text-white font-bold text-lg shadow-2xl shadow-primary-purple/40 hover:scale-105 transition-transform flex items-center gap-2 cursor-none"
+                            className="px-10 py-4 rounded-full bg-oceanic text-white font-bold text-lg shadow-2xl shadow-oceanic/40 hover:scale-105 transition-transform flex items-center gap-2 cursor-none"
                         >
                             Start Your Journey
                         </Link>
                     </MagneticButton>
 
-                    <button className="text-sm font-bold tracking-wider uppercase hover:text-primary-purple transition-colors flex items-center gap-2 group cursor-none">
-                        <span className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:border-primary-purple group-hover:bg-primary-purple/10 transition-all">
+                    <button className="text-sm font-bold tracking-wider uppercase hover:text-oceanic transition-colors flex items-center gap-2 group cursor-none">
+                        <span className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center group-hover:border-oceanic group-hover:bg-oceanic/10 transition-all">
                             <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" className="translate-x-0.5">
                                 <path d="M12.5 7.5L3.5 13L3.5 2L12.5 7.5Z" fill="currentColor" />
                             </svg>
@@ -124,7 +124,7 @@ export default function Hero() {
                 className="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-30 flex flex-col items-center gap-2"
             >
                 <span className="text-[10px] uppercase tracking-widest font-bold">Scroll to Explore</span>
-                <div className="w-[1px] h-12 bg-gradient-to-b from-primary-purple to-transparent" />
+                <div className="w-[1px] h-12 bg-gradient-to-b from-oceanic to-transparent" />
             </motion.div>
         </section>
     );

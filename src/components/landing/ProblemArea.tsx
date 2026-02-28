@@ -12,25 +12,25 @@ const problems = [
         icon: MessageCircle,
         title: "No one to talk to",
         description: "Loneliness can be overwhelming. We provide a 24/7 listener who actually understands.",
-        color: "from-primary-purple/20 to-primary-purple/5"
+        color: "from-oceanic/20 to-oceanic/5"
     },
     {
         icon: Ghost,
         title: "Social Anxiety",
         description: "Fear of judgment holds you back. Practice social scenarios in a safe, judgment-free zone.",
-        color: "from-primary-blue/20 to-primary-blue/5"
+        color: "from-nectarine/20 to-nectarine/5"
     },
     {
         icon: UserX,
         title: "Fear of Expression",
         description: "Struggling to find the right words? We help you find your voice and speak your truth.",
-        color: "from-accent-pink/20 to-accent-pink/5"
+        color: "from-nectarine/20 to-nectarine/5"
     },
     {
         icon: TrendingDown,
         title: "Low Confidence",
         description: "Build self-esteem through daily challenges and positive reinforcement from your AI companion.",
-        color: "from-primary-purple/20 to-primary-purple/5"
+        color: "from-oceanic/20 to-oceanic/5"
     }
 ];
 
@@ -78,7 +78,7 @@ export default function ProblemArea() {
             <div className="max-w-7xl mx-auto relative z-10">
                 <div className="text-center mb-20 problem-heading">
                     <h2 className="text-4xl md:text-6xl font-heading font-black mb-6 tracking-tight">
-                        Connected Everywhere. <br /> <span className="text-primary-blue">Understood Nowhere.</span>
+                        Connected Everywhere. <br /> <span className="text-nectarine">Understood Nowhere.</span>
                     </h2>
                     <p className="text-lg text-foreground/60 max-w-2xl mx-auto">
                         Modern digital platforms prioritize attention over emotional well-being.
@@ -91,16 +91,16 @@ export default function ProblemArea() {
                         <div
                             key={index}
                             ref={(el) => { cardsRef.current[index] = el; }}
-                            className={`group p-8 rounded-3xl glass-dark border-white/5 hover:border-primary-purple/30 transition-all duration-500 relative overflow-hidden`}
+                            className={`group p-8 rounded-3xl glass-dark border-white/5 hover:border-oceanic/30 transition-all duration-500 relative overflow-hidden`}
                         >
                             <div className={`absolute inset-0 bg-gradient-to-br ${problem.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
 
                             <div className="relative z-10">
-                                <div className="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-primary-purple/20 transition-all duration-500 text-primary-purple">
+                                <div className="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-oceanic/20 transition-all duration-500 text-oceanic">
                                     <problem.icon size={28} />
                                 </div>
 
-                                <h3 className="text-xl font-heading font-bold mb-4 group-hover:text-primary-purple transition-colors">
+                                <h3 className="text-xl font-heading font-bold mb-4 group-hover:text-oceanic transition-colors">
                                     {problem.title}
                                 </h3>
 
@@ -110,15 +110,15 @@ export default function ProblemArea() {
                             </div>
 
                             {/* Decorative Glow */}
-                            <div className="absolute -bottom-10 -right-10 w-32 h-32 bg-primary-purple/10 rounded-full blur-2xl group-hover:bg-primary-purple/20 transition-all" />
+                            <div className="absolute -bottom-10 -right-10 w-32 h-32 bg-oceanic/10 rounded-full blur-2xl group-hover:bg-oceanic/20 transition-all" />
                         </div>
                     ))}
                 </div>
             </div>
 
             {/* Background decoration */}
-            <div className="absolute top-1/2 left-0 -translate-y-1/2 w-64 h-64 bg-primary-blue/5 rounded-full blur-[100px] pointer-events-none" />
-            <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary-purple/5 rounded-full blur-[120px] pointer-events-none" />
+            <div className="absolute top-1/2 left-0 -translate-y-1/2 w-64 h-64 bg-nectarine/5 rounded-full blur-[100px] pointer-events-none" />
+            <div className="absolute bottom-0 right-0 w-96 h-96 bg-oceanic/5 rounded-full blur-[120px] pointer-events-none" />
         </section>
     );
 }

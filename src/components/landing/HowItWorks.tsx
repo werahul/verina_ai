@@ -57,7 +57,7 @@ export default function HowItWorks() {
     }, []);
 
     return (
-        <div ref={triggerRef} className="overflow-hidden bg-bg-navy border-y border-white/5">
+        <div ref={triggerRef} className="overflow-hidden bg-onyx border-y border-white/5">
             <div
                 ref={sectionRef}
                 className="h-screen w-[300vw] flex flex-row relative"
@@ -72,12 +72,12 @@ export default function HowItWorks() {
                         </div>
 
                         <div className="max-w-4xl w-full flex flex-col md:flex-row items-center gap-12 md:gap-20 z-10">
-                            <div className="w-48 h-48 md:w-64 md:h-64 rounded-[40px] bg-gradient-to-br from-primary-purple to-primary-blue flex items-center justify-center shrink-0 shadow-2xl shadow-primary-purple/20">
+                            <div className="w-48 h-48 md:w-64 md:h-64 rounded-[40px] bg-gradient-to-br from-oceanic to-nectarine flex items-center justify-center shrink-0 shadow-2xl shadow-oceanic/20">
                                 <step.icon size={80} className="text-white" />
                             </div>
 
                             <div className="flex flex-col text-center md:text-left">
-                                <span className="text-primary-purple font-bold tracking-[0.2em] uppercase text-sm mb-4">Step {step.number}</span>
+                                <span className="text-oceanic font-bold tracking-[0.2em] uppercase text-sm mb-4">Step {step.number}</span>
                                 <h3 className="text-4xl md:text-7xl font-heading font-black mb-8 leading-tight">
                                     {step.title}
                                 </h3>
@@ -92,7 +92,7 @@ export default function HowItWorks() {
                             {steps.map((_, i) => (
                                 <div
                                     key={i}
-                                    className={`h-1.5 transition-all duration-500 rounded-full ${i === index ? 'w-12 bg-primary-purple' : 'w-3 bg-white/20'}`}
+                                    className={`h-1.5 transition-all duration-500 rounded-full ${i === index ? 'w-12 bg-oceanic' : 'w-3 bg-white/20'}`}
                                 />
                             ))}
                         </div>

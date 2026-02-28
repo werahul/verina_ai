@@ -3,18 +3,19 @@
 import { motion } from "framer-motion";
 import MagneticButton from "@/components/ui/MagneticButton";
 import Link from "next/link";
+import Logo from "@/components/ui/Logo";
 
 export default function CTASection() {
     return (
         <section id="join" className="py-24 px-6 relative overflow-hidden">
-            <div className="absolute inset-0 bg-primary-purple/5 pointer-events-none" />
+            <div className="absolute inset-0 bg-oceanic/5 pointer-events-none" />
 
             <div className="max-w-5xl mx-auto glass-dark rounded-[60px] p-12 md:p-24 text-center border-white/10 relative overflow-hidden">
                 {/* Animated background glow */}
                 <motion.div
                     animate={{ scale: [1, 1.2, 1], opacity: [0.3, 0.5, 0.3] }}
                     transition={{ repeat: Infinity, duration: 8 }}
-                    className="absolute -top-1/2 -left-1/2 w-full h-full bg-primary-purple/20 blur-[120px] rounded-full"
+                    className="absolute -top-1/2 -left-1/2 w-full h-full bg-oceanic/20 blur-[120px] rounded-full"
                 />
 
                 <div className="relative z-10">
@@ -32,7 +33,7 @@ export default function CTASection() {
                         <MagneticButton>
                             <Link
                                 href="#"
-                                className="px-12 py-5 rounded-full bg-primary-purple text-white font-bold text-xl shadow-2xl shadow-primary-purple/40 hover:scale-105 transition-all flex items-center gap-3 cursor-none"
+                                className="px-12 py-5 rounded-full bg-oceanic text-white font-bold text-xl shadow-2xl shadow-oceanic/40 hover:scale-105 transition-all flex items-center gap-3 cursor-none"
                             >
                                 Start Your Growth Journey
                                 <svg width="20" height="20" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -48,20 +49,17 @@ export default function CTASection() {
 
             <footer className="mt-24 pt-12 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-8 max-w-7xl mx-auto">
                 <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 bg-primary-purple rounded-lg flex items-center justify-center">
-                        <span className="text-white font-black text-lg">V</span>
-                    </div>
-                    <span className="font-heading font-bold text-lg">Verina AI</span>
+                    <Logo iconColor="text-nectarine" textColor="text-wheat" />
                 </div>
 
                 <div className="flex items-center gap-8 text-sm font-medium text-foreground/40">
-                    <Link href="/privacy" className="hover:text-primary-purple transition-colors">Privacy Policy</Link>
-                    <Link href="/terms" className="hover:text-primary-purple transition-colors">Terms of Service</Link>
-                    <a href="#" className="hover:text-primary-purple transition-colors">Twitter</a>
-                    <a href="#" className="hover:text-primary-purple transition-colors">Contact</a>
+                    <Link href="/privacy" className="hover:text-oceanic transition-colors">Privacy Policy</Link>
+                    <Link href="/terms" className="hover:text-oceanic transition-colors">Terms of Service</Link>
+                    <a href="#" className="hover:text-oceanic transition-colors">Twitter</a>
+                    <a href="#" className="hover:text-oceanic transition-colors">Contact</a>
                 </div>
 
-                <p className="text-xs text-foreground/30">© 2026 GrowthAI. All rights reserved.</p>
+                <p className="text-xs text-foreground/30">© 2026 Verina AI. All rights reserved.</p>
             </footer>
         </section>
     );
